@@ -17,3 +17,13 @@ De snelheid waarmee de website werd geladen was net onder de 2500 miliseconden, 
 ## Afbeeldingen
 ![Screenshot 2024-04-17 115933](https://github.com/TristanKatte/user-experience-enhanced-website/assets/134813224/0afda1e9-ba6c-4b23-9202-35ee59fe1b29)
 De afbeeldingen die zijn gebruikt op de website hadden een zeer snelle laadtijd, waarvan de langzaamste afbeelding een laadtijd had van 226ms.
+
+## Custom fonts/icon fonts
+
+## Kleur & kleurenblindheid
+
+## Muis/trackpad
+
+## Javascript
+
+## content/adblockers
