@@ -38,6 +38,10 @@ Op het moment dat de muis en/of trackpad om wat voor reden dan ook niet werken, 
 ## Javascript
 Op het moment dat Javascript is uitgeschakeld, veranderd de layout drastisch en kunnen de video's op de website niet worden afgespeeld.
 
+![Screenshot 2024-04-19 102242](https://github.com/TristanKatte/user-experience-enhanced-website/assets/134813224/ef177d94-9dbe-4b5f-b30e-e45bb0a0686e)
+
+
+
 
 ## content/adblockers
 Er zijn geen advertenties aanwezig op de website
