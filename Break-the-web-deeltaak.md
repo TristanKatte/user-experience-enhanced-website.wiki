@@ -36,5 +36,8 @@ Op het gebied van kleurcontrast voor kleurenblinden scoort de website niet overa
 Op het moment dat de muis en/of trackpad om wat voor reden dan ook niet werken, werkt het navigeren met de tab-toets ook niet volgens plan. In plaats van door het menu te tabben, wordt je doorgeleid naar de bodem van de website.
 
 ## Javascript
+Op het moment dat Javascript is uitgeschakeld, veranderd de layout drastisch en kunnen de video's op de website niet worden afgespeeld.
+
 
 ## content/adblockers
+Er zijn geen advertenties aanwezig op de website
