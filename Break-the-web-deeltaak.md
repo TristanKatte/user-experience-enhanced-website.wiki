@@ -14,11 +14,17 @@ Voor de deeltaak break the Web heb ik de website van mijn sportschool onderzocht
 ![Screenshot 2024-04-17 122706](https://github.com/TristanKatte/user-experience-enhanced-website/assets/134813224/d159d552-3939-4a71-b4e7-aab2d7c7ec48)
 De snelheid waarmee de website werd geladen was net onder de 2500 miliseconden, wat erg snel was. Daarintegen was het cache uitgezet om deze snelheid te testen.
 
+![Screenshot 2024-04-19 103608](https://github.com/TristanKatte/user-experience-enhanced-website/assets/134813224/bf80a1db-98c1-4309-b20b-05fbb02eda11)
+![Screenshot 2024-04-19 103707](https://github.com/TristanKatte/user-experience-enhanced-website/assets/134813224/b57bba49-3f02-4544-b299-af6a3b56d627)
+
+
 ## Afbeeldingen
 ![Screenshot 2024-04-17 115933](https://github.com/TristanKatte/user-experience-enhanced-website/assets/134813224/0afda1e9-ba6c-4b23-9202-35ee59fe1b29)
 De afbeeldingen die zijn gebruikt op de website hadden een zeer snelle laadtijd, waarvan de langzaamste afbeelding een laadtijd had van 226ms.
 
 ## Custom fonts/icon fonts
+
+
 ![Screenshot 2024-04-17 120055](https://github.com/TristanKatte/user-experience-enhanced-website/assets/134813224/57398f30-a2e9-4fe3-b35a-bc8bb8ba403f)
 De 6 custom fonts op de website hebben ook een zeer snelle laadtijd, waarvan de langzaamste een laadtijd had van 267 ms.
 
