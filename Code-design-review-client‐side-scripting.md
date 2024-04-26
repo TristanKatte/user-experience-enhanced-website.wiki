@@ -1,0 +1,1 @@
+Voor de code/design review van 26-04-2024 heb ik mezelf ingedeeld bij groep 3, gezien ik al 2 POST routes werkend heb, maar zonder te hebben gefetcht.
