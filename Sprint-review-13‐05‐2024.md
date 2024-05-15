@@ -1,0 +1,5 @@
+Op 13 mei 2024 was het weer tijd voor de sprint review met Michel. Hier heb ik mijn project online gezet en de werking laten zien hoe stakeholders sdg's kunnen kiezen en die naar de volgende pagina kunnen posten, dat ze er vervolgens een score kunnen kiezen per sdg van -5 tot +5 en deze score naar het dashboard kunnen posten (dat laatste had ik nog niet geheel werkend gekregen). 
+
+De feedback die ik van Michel heb gekregen is dat ik ook de stakeholders moet toevoegen, zodat deze de sdg's van toepassing kunnen kiezen. Voor de rest vond hij dat het er goed uitzag. Tot slot had ik nog een vraag aan Michel kunnen stellen, en dat was dat als stakeholders een toelichting zouden kunnen geven op hun score, dat die de keuzes van andere bedrijven/stakeholders kunnen beinvloeden voor een misschien betere handprint score.
+
+Michel zag hier wel mee zitten, want zoals hij later had uitgelegd, de sdg's zijn een soort "print-outs" die bedrijven in hun bedrijf hangen om te laten zien hoe goed/slecht bezig ze zijn en hoe ze dat in de jaren erna aan kunnen werken.
